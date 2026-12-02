@@ -1,0 +1,3 @@
+_target_: poster_latent.models.lewm.LeWMActionEncoder
+smoothed_dim: 10
+mlp_scale: 4

@@ -1,0 +1,45 @@
+{
+  "task": "og-point-spiral",
+  "source": "valid outgoing TRAIN actions only; no final placeholders, validation or test",
+  "train_episodes": 3960,
+  "training_actions": 396000,
+  "action_mean": [
+    -0.004503287374973297,
+    0.005502875428646803
+  ],
+  "action_std": [
+    0.5529501438140869,
+    0.5572628378868103
+  ],
+  "state_mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "state_std": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "proprio_mean": [
+    0.0
+  ],
+  "proprio_std": [
+    1.0
+  ],
+  "median_training_trajectory_actions": 100,
+  "dataset_manifest_sha256": "8193ce2b7ca66a96b9cd0a9b7b21811a1253bb1fcd74093e12654efe67df1b8a",
+  "identity": "460fe959ad903b3ceaf99107c690aa8ace0315225366217833aefe1c222d18a5"
+}

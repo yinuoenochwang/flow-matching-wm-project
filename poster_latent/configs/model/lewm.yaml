@@ -1,0 +1,25 @@
+defaults:
+  - encoder: lewm
+  - predictor: lewm
+  - action_encoder: lewm
+  - proprio_encoder: none
+  - objective: lewm
+  - _self_
+
+image_size: 224
+fusion: broadcast
+num_proprio_repeat: 1
+action_emb_dim: 192
+proprio_emb_dim: 0
+train_encoder: true
+train_action_encoder: true
+train_predictor: true
+heads: {}
+reward_head:
+  enabled: false
+  hidden_dim: 128
+  num_hidden_layers: 2
+  activation: relu
+  dropout: 0.0
+  detach_world_model: true
+reward_loss_weight: 1.0

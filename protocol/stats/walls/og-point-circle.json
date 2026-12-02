@@ -1,0 +1,45 @@
+{
+  "task": "og-point-circle",
+  "source": "valid outgoing TRAIN actions only; no final placeholders, validation or test",
+  "train_episodes": 3960,
+  "training_actions": 396000,
+  "action_mean": [
+    0.0032752729021012783,
+    0.005573872476816177
+  ],
+  "action_std": [
+    0.5471870303153992,
+    0.5515182614326477
+  ],
+  "state_mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "state_std": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "proprio_mean": [
+    0.0
+  ],
+  "proprio_std": [
+    1.0
+  ],
+  "median_training_trajectory_actions": 100,
+  "dataset_manifest_sha256": "3d5c20a6c0299afa7e7748accc57161cb3312c55109a93b77b868694b6900c7c",
+  "identity": "8f80aeb00656a3673865a17a0b26ca0d4632e63d23097a53623e6bdad60c1bc2"
+}

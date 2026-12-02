@@ -1,0 +1,45 @@
+{
+  "task": "og-point-arena",
+  "source": "valid outgoing TRAIN actions only; no final placeholders, validation or test",
+  "train_episodes": 3960,
+  "training_actions": 396000,
+  "action_mean": [
+    -0.0007309891516342759,
+    0.002117048716172576
+  ],
+  "action_std": [
+    0.48989108204841614,
+    0.48733213543891907
+  ],
+  "state_mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "state_std": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "proprio_mean": [
+    0.0
+  ],
+  "proprio_std": [
+    1.0
+  ],
+  "median_training_trajectory_actions": 100,
+  "dataset_manifest_sha256": "8963b97367b0e67bd53821be3919e48f838e5fff93ca25f51333c343975ee975",
+  "identity": "ac05465fc61dc87942bac58a580d5f5f01ac9cc36926dcfd76cf517b4ae54c7f"
+}

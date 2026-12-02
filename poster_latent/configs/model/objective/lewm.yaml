@@ -1,0 +1,11 @@
+_target_: poster_latent.models.objectives.Objective
+losses:
+  pred_mse:
+    _target_: poster_latent.models.objectives.PredMSE
+    target: online
+    weight: 1.0
+  sigreg:
+    _target_: poster_latent.models.objectives.sigreg.SIGRegLoss
+    weight: 0.09
+    knots: 17
+    num_proj: 1024

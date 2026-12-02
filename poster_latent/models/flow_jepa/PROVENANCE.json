@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/HuoYanchen/Flow-JEPA",
+  "commit": "6b6a88b45a93ba1bcb2ce65af6c2003e771fe376",
+  "files": {
+    "upstream.py": {
+      "source": "module.py",
+      "original_sha256": "06fbc378cc73d3dcb5447259cd20323a437e9378ee45f716718c2de391a7f305"
+    },
+    "upstream_model.py": {
+      "source": "jepa.py",
+      "original_sha256": "30a604092821468f26d44e014089bd2fa4e24f2311860bc14d4cef9a9fae7b58"
+    }
+  },
+  "modifications": "Imports and formatting follow repository style. Suite preprocessing and shared model configuration are in __init__.py."
+}

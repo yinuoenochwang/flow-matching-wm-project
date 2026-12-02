@@ -1,0 +1,7 @@
+_target_: poster_latent.models.lewm.LeWMEncoder
+image_size: ${model.image_size}
+patch_size: 14
+emb_dim: 192
+depth: 12
+heads: 3
+projector_hidden_dim: 2048

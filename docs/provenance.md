@@ -1,0 +1,14 @@
+# Sources and reproducibility
+
+The experiment uses artifacts from the NYU Agentic Learning AI Lab's MMBench2 XL campaigns. This repository has its own Git history. It includes the model components, simulator adapters and scoring code needed for the poster. Relative paths, portable preprocessing and the command-line entry points were added for this distribution. Numerical results and images were exported from the completed experiments. [Model and dataset papers](../REFERENCES.md) · [Bibliography](../references.bib)
+
+| Component | Provenance |
+|---|---|
+| Flow-JEPA | The velocity predictor and flow objective were adapted from Huo et al. The upstream revision and file hashes are recorded in the source tree. [Upstream revision](https://github.com/HuoYanchen/Flow-JEPA/tree/6b6a88b45a93ba1bcb2ce65af6c2003e771fe376) · [Provenance](../poster_latent/models/flow_jepa/PROVENANCE.json) · [License](../poster_latent/models/flow_jepa/LICENSE) |
+| LeWM | LeWM encoder, predictor and SIGReg blocks retain their upstream provenance and license. [Provenance](../poster_latent/models/lewm/PROVENANCE.json) · [License](../poster_latent/models/lewm/LICENSE) |
+| DINO-WM and TS | The patch-based predictor and straightening objective use the archived lab implementation. The DINOv2 ViT-S/14 backbone is vendored from Meta’s Apache-2.0 release. [DINO-WM](https://github.com/gaoyuezhou/dino_wm) · [Temporal straightening](https://github.com/agentic-learning-ai-lab/temporal-straightening) · [DINOv2 license](../poster_dino/LICENSE) |
+| TD-MPC2 | The offline sparse hindsight training protocol is the lab’s goal-conditioned adaptation. [Original TD-MPC2 implementation](https://github.com/nicklashansen/tdmpc2) · [Training configuration](../poster/tdmpc2.yaml) |
+| Simulators | OGBench supplies the PointMaze physics; the MMBench2-specific maps and state restoration are included. Reacher uses the DeepMind Control Suite and the original two-link camera. [OGBench](https://github.com/seohongpark/ogbench) · [DeepMind Control Suite](https://github.com/google-deepmind/dm_control) |
+| Outputs | The tables, 22 panels and 440 native tiles were produced by these experiments. The portable report reads the archived per-layout results and validates the per-checkpoint/bank pairing. [Results](../results/) · [Checkpoint identities](../results/tables/checkpoints.csv) |
+
+The published metadata supports identity checks without publishing the XL training pixels or learned weights. The original 660 test and 660 validation start/goal image pairs were checked against their archived file hashes. The repository stores separate SHA-256 values over contiguous RGB bytes for both frames of every case. The held-out comparisons, primary figures, and planning rates all refer to one training seed. Paired evaluation permits direct within-case comparison; sampling variation across training seeds is unmeasured.

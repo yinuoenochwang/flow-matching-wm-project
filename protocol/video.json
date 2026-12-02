@@ -1,0 +1,1807 @@
+{
+  "commit": "ff9c0aa8d47685ed972414c67f1b7225e37ff85e",
+  "resize": "upstream torch bilinear align_corners=False, float normalization then uint8 truncation",
+  "video_clock": "one source video frame per recorded environment action",
+  "clips": [
+    {
+      "index": 0,
+      "source": {
+        "path": "src/env/data/video_hard/video0.mp4",
+        "git_blob_sha1": "cce1c7ffd8092e4338c91bc99dd0f25d92577106",
+        "sha256": "661cb56b3bac3935c899de6ab0ed43d482e1f0ce0deec1010e567f1f7fca9573"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "a02462281e2832185730f8e3f43fbf8e4e0ae95acc3b2f8a2c7025a9fd8d26cc",
+      "file": "assets/video_hard/video0.npy"
+    },
+    {
+      "index": 1,
+      "source": {
+        "path": "src/env/data/video_hard/video1.mp4",
+        "git_blob_sha1": "6c70a60e0a81dda4d7296a60dcd64112805ba4fa",
+        "sha256": "13464fa6dcf2e253798b0909df138622047fa325bf7761f75b6893b46c23f986"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "d2541507fc08717fa6c459ceab9b4aed02b0ee2c3502b7be57d2b353058a270e",
+      "file": "assets/video_hard/video1.npy"
+    },
+    {
+      "index": 2,
+      "source": {
+        "path": "src/env/data/video_hard/video2.mp4",
+        "git_blob_sha1": "e564c88d4dc8206c680763503ee20b55b14995c0",
+        "sha256": "d5714a4ae5816f4a2e2a5cd20156735c7dd423f2062389893b811e946ef63675"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "51a53829424001a5610e8ef0839578667f8e36b965531f572e1da9c9a588dc4d",
+      "file": "assets/video_hard/video2.npy"
+    },
+    {
+      "index": 3,
+      "source": {
+        "path": "src/env/data/video_hard/video3.mp4",
+        "git_blob_sha1": "7e8eb386fd11d064e04602e4d748aa2d06a73928",
+        "sha256": "5b9ce663b9d8f69e169c81fa2ddca90918c4f5ce2983eabee12037e6cac4ab9a"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "f1eebd7df39615519fa1bd690114c5f20c1e4abaa05ffd50027a3f13d3d06605",
+      "file": "assets/video_hard/video3.npy"
+    },
+    {
+      "index": 4,
+      "source": {
+        "path": "src/env/data/video_hard/video4.mp4",
+        "git_blob_sha1": "8d6f81966268993276d114ca4e6ea7d1768139c0",
+        "sha256": "c06cfdbbff64257ea891713aadb7d303819087e46947f6b0d276480bf97094b3"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "fbd6809637a59b5dcedc87b52a88d49102cf889a54859e6fea7887f64117d52b",
+      "file": "assets/video_hard/video4.npy"
+    },
+    {
+      "index": 5,
+      "source": {
+        "path": "src/env/data/video_hard/video5.mp4",
+        "git_blob_sha1": "954b9dbccf415dc7775cc148d8baa89363bb6701",
+        "sha256": "802ad84406b6a92e18d58d7872ad7875026280c0f215a5bf97920640b0fa74c1"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "e3f1e117444bf650600804acb12dfa42a7a65eef48768c677c4995867b139228",
+      "file": "assets/video_hard/video5.npy"
+    },
+    {
+      "index": 6,
+      "source": {
+        "path": "src/env/data/video_hard/video6.mp4",
+        "git_blob_sha1": "9da29c0e5dba40836519cc574b677f3228c48698",
+        "sha256": "74cc50c24d375cd379c4a0ea2da46babdf391dc2b72127c59f832c37763f3e87"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "c8b429d0ce233851e781727463a1888e88f434ab74f4189741036854456336b9",
+      "file": "assets/video_hard/video6.npy"
+    },
+    {
+      "index": 7,
+      "source": {
+        "path": "src/env/data/video_hard/video7.mp4",
+        "git_blob_sha1": "e74e51c6fb42a4c8fb66249a9b9730be85834e80",
+        "sha256": "4a1bc007d51edb8631b9d4c7f2a32a91b92fd3ebffbfc24bd882e9647413fdce"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "56a2a22e5541b0910f167bba9bf2c543eab7649bcd9c7351cad9ad80c284eed2",
+      "file": "assets/video_hard/video7.npy"
+    },
+    {
+      "index": 8,
+      "source": {
+        "path": "src/env/data/video_hard/video8.mp4",
+        "git_blob_sha1": "5f325a395f5916dd57b5fe414e04f0e067efa816",
+        "sha256": "5ebcc1910d9e1c85e29c587044c937f0350fd78e6c9b8c42c91cf1e76172ad7e"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "42b72170255bd2a1cfdc65c287f5075ce14f65e2d4194822081d5fb96f4f154b",
+      "file": "assets/video_hard/video8.npy"
+    },
+    {
+      "index": 9,
+      "source": {
+        "path": "src/env/data/video_hard/video9.mp4",
+        "git_blob_sha1": "69ff278626c8fb038b90275b66df2ef8ca426395",
+        "sha256": "9e1b156a4a51d184c828978f22ee3e7627c6c218b206e78d7ebd9524e782fd77"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "c18a5806cdf618b7a628afde6580468e078a95206554f3c3a91f8fec1ee0c71b",
+      "file": "assets/video_hard/video9.npy"
+    },
+    {
+      "index": 10,
+      "source": {
+        "path": "src/env/data/video_hard/video10.mp4",
+        "git_blob_sha1": "0f8f8a5683201b76eb12d2af72994d9f0d1f28cf",
+        "sha256": "5530f51450d0b8b3dedaf32ed63cdec20970b08186f9245cc9f3eccccd1c1606"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "69bb5e8a9154577c1be9026e2774397d2e60fbf6f7c3aae120e851a930199812",
+      "file": "assets/video_hard/video10.npy"
+    },
+    {
+      "index": 11,
+      "source": {
+        "path": "src/env/data/video_hard/video11.mp4",
+        "git_blob_sha1": "91f66d404f0fe377aee395f132d0e0b7513a555c",
+        "sha256": "5b738bf145f636ea489ead2d3f20886cee5a502b954ea59d7790d16deabf2c33"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "f042868b49b86e06e2f2b3e84322460ff0e6a7ef76df09b02c0445e5f5bbe8ba",
+      "file": "assets/video_hard/video11.npy"
+    },
+    {
+      "index": 12,
+      "source": {
+        "path": "src/env/data/video_hard/video12.mp4",
+        "git_blob_sha1": "b38f072877f512d61d7d798594194d5e6c2812f2",
+        "sha256": "c786532f99c3241ecac9b4a42ee87067cdc4ad33d3b943cd0229dfb5f42a07a5"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "21d82e7147067318a2ac1d2454e3af896fa5d6a44efdcbf7a8c2e911b6471cd9",
+      "file": "assets/video_hard/video12.npy"
+    },
+    {
+      "index": 13,
+      "source": {
+        "path": "src/env/data/video_hard/video13.mp4",
+        "git_blob_sha1": "610d0a335d309c25ccbe65794b79c6d2ec877403",
+        "sha256": "5b1a3f63b7f690fd6853be91e4bf1d2a1c6d5c4443ae2a1481ea23eab74f22c9"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "8711488c22d8228d4ee2fc9755bd24ee0edd3468907ee95f7ef9db506373324b",
+      "file": "assets/video_hard/video13.npy"
+    },
+    {
+      "index": 14,
+      "source": {
+        "path": "src/env/data/video_hard/video14.mp4",
+        "git_blob_sha1": "fda005c2ea7022e066c62a112ad7f3a8e61bb921",
+        "sha256": "7498bad73f2e912e97710f58f86dddaab0d8f71601d95d312d26c97145728c5b"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "86d1c1bcbba9a14e3e82947a740baf4184850515bbc5df20a9e1b0862068dfb3",
+      "file": "assets/video_hard/video14.npy"
+    },
+    {
+      "index": 15,
+      "source": {
+        "path": "src/env/data/video_hard/video15.mp4",
+        "git_blob_sha1": "d5b0754cce95c61024b9ab5440db776a491bceb9",
+        "sha256": "7487933330bdbc2776a1341b0a9e38e6a11d35351f791c1434223cdf4f133655"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "da0f36d39b317cbdb6528d060baeb8d52fb5504e900ee0c69f66f2b54d0428e6",
+      "file": "assets/video_hard/video15.npy"
+    },
+    {
+      "index": 16,
+      "source": {
+        "path": "src/env/data/video_hard/video16.mp4",
+        "git_blob_sha1": "e8bb254b451833d0f17ea1d1686651a7310c221a",
+        "sha256": "1d3d813b4cd4310b3a84b3407ff368c6cdfff460463d3d409c8b489e6c38de45"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "3a8b3d168ae50dddedfac0a22129dcbfaa8372f6d4c223edea9fd1101ba16900",
+      "file": "assets/video_hard/video16.npy"
+    },
+    {
+      "index": 17,
+      "source": {
+        "path": "src/env/data/video_hard/video17.mp4",
+        "git_blob_sha1": "7f9e5c44093a8e75c20c2775883ee3e1f990cdf5",
+        "sha256": "c1507da3514f8e8c1c2c1ceb1a9f77a97ac270f527f622c28229fd7e4fb320d5"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "297ba17edc7774731ae24def0b58027b00bc075767b294cb7a8ff90531f7d63e",
+      "file": "assets/video_hard/video17.npy"
+    },
+    {
+      "index": 18,
+      "source": {
+        "path": "src/env/data/video_hard/video18.mp4",
+        "git_blob_sha1": "5b87cb66445ecac8562c6a82f243c2b8bfa1d345",
+        "sha256": "3d1a0ad2a0f7d5277f1dcd8e0b896ec177753d04c5f8f95eb2e6752d07681910"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "1742f516ec0920a467116d3510d29cc8ca7d3857807e9600a94f00f9f313192d",
+      "file": "assets/video_hard/video18.npy"
+    },
+    {
+      "index": 19,
+      "source": {
+        "path": "src/env/data/video_hard/video19.mp4",
+        "git_blob_sha1": "44f8d5b897fbe3746718a5cf3e579b7e95877a54",
+        "sha256": "d38fba9319776f33fb7d4cb1e986b6414eed81caf6106045d5ac95c498cfe33a"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "44d080a66338b3e629c380c53e463541c1d7b1176d1674baedb83722db4ac939",
+      "file": "assets/video_hard/video19.npy"
+    },
+    {
+      "index": 20,
+      "source": {
+        "path": "src/env/data/video_hard/video20.mp4",
+        "git_blob_sha1": "94b803f1af0fae68042ade89595201440bcc9219",
+        "sha256": "faf3a4fe0110a75059277757dd38b68782f9ab13c0c6e546c47357153793087b"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "b1085373e874cbc4a48081193e1329d1a0cc28e5fbd29457c7d792c393fe3876",
+      "file": "assets/video_hard/video20.npy"
+    },
+    {
+      "index": 21,
+      "source": {
+        "path": "src/env/data/video_hard/video21.mp4",
+        "git_blob_sha1": "f70802734663ad6bae83613c8cc7b3607eabe1cf",
+        "sha256": "1e8e46eb5b184c123f59ed13652308c949c03bc1c3c63c30be6dba2020acd2fa"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "ad7dd920ba8f24ceccd84938984e294ab41ce3fa165ac1943814eddd121188f5",
+      "file": "assets/video_hard/video21.npy"
+    },
+    {
+      "index": 22,
+      "source": {
+        "path": "src/env/data/video_hard/video22.mp4",
+        "git_blob_sha1": "853f6d73dd6f5d965d83058196226c3de557b518",
+        "sha256": "4d5716f0d766cda9f5069a284fecaaa67d8e4077bd58fe0ab8d7ab88643345de"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "eed088de7a2f5ac93a4c7190494dd0a191ebccf15a58876cbcaf4b97abf4d7f3",
+      "file": "assets/video_hard/video22.npy"
+    },
+    {
+      "index": 23,
+      "source": {
+        "path": "src/env/data/video_hard/video23.mp4",
+        "git_blob_sha1": "8ad27b107956d4a216f598efd9bb169e6308fae2",
+        "sha256": "770d314ae98e55c397afe9ae7d8359b2c81742c838fca1cd700f6e49cf34700d"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "67b6c2190cfe93b1ee8492d8c371a906d81dc1f7d7bb0f3e58d7502d5617ea47",
+      "file": "assets/video_hard/video23.npy"
+    },
+    {
+      "index": 24,
+      "source": {
+        "path": "src/env/data/video_hard/video24.mp4",
+        "git_blob_sha1": "727c30ad507b78347bc04462e64ba4dad3760d46",
+        "sha256": "dffd7695ff7cc2d432abc15f21c9d50ad94bbd796a54c7fdd46e073a21dbe3f5"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "6fdefe3d66054f06d106086a3d8894b3c6fa5cd3561bac0022722b7fe6262318",
+      "file": "assets/video_hard/video24.npy"
+    },
+    {
+      "index": 25,
+      "source": {
+        "path": "src/env/data/video_hard/video25.mp4",
+        "git_blob_sha1": "92d5abd0442fdab52f473aefdaecf45ce6839c15",
+        "sha256": "3b877b06787d36b61732c89b5130614d5bc82fe6a4ae81f4eae3d318d2f67a30"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "10207436fcb78aaf9cbbaa5b39209662f7ea00abdebb2f9c92405b76e3f849b1",
+      "file": "assets/video_hard/video25.npy"
+    },
+    {
+      "index": 26,
+      "source": {
+        "path": "src/env/data/video_hard/video26.mp4",
+        "git_blob_sha1": "a16ca15dccd1366571b5d110c8f932f1563594b0",
+        "sha256": "c2add27fd6e517ab8a0c09a890f25a4298d6a9b36e29cdeb171c74c595543858"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "dcbb03879641767b2765f98d91f9d2321cd0790a2537c2322663e866585e6f7d",
+      "file": "assets/video_hard/video26.npy"
+    },
+    {
+      "index": 27,
+      "source": {
+        "path": "src/env/data/video_hard/video27.mp4",
+        "git_blob_sha1": "757dc546611d87a9ce0c86d0e13333ad3c6b99bb",
+        "sha256": "e9d748aa68b7d7c4aaed2ca676608990c2130f76e14b472cd6726b48a88dc244"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "c54818e7b61fe0c3eb374ba1aeeb4fe2ac6483a97ea35f18b2d56853ff62039c",
+      "file": "assets/video_hard/video27.npy"
+    },
+    {
+      "index": 28,
+      "source": {
+        "path": "src/env/data/video_hard/video28.mp4",
+        "git_blob_sha1": "5c8e7654fcb7ca81af620b502739888d49800252",
+        "sha256": "5f85a36e17f6c4af299c79915dd42f2c7d359acb278c2497b0ac22eb25ad4369"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "0734b06eede5babbec015085fdc93b12795ffed43e02ca6c3a8e6a831096cb19",
+      "file": "assets/video_hard/video28.npy"
+    },
+    {
+      "index": 29,
+      "source": {
+        "path": "src/env/data/video_hard/video29.mp4",
+        "git_blob_sha1": "e860e3ac3bb9814040d2d3dba52cb04ed02bcb7a",
+        "sha256": "3cdb41b24c3eaa6e90b8adb05fe7a5519043ec8f9df2b575f5e5ab518259e7bf"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "8d062520c1fbd4e6cf818078285d964f70875549d6b294903436462eebd2cde2",
+      "file": "assets/video_hard/video29.npy"
+    },
+    {
+      "index": 30,
+      "source": {
+        "path": "src/env/data/video_hard/video30.mp4",
+        "git_blob_sha1": "d4f268eeed6ed712c1a278054b27acc10410ab2c",
+        "sha256": "b42bb98af04a335a17e754515e958699909f52a674e323b7fbf6ab490b073a8a"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "bfc5ec3e17107a745710172916557810098397533b09c83bcef29849794b852d",
+      "file": "assets/video_hard/video30.npy"
+    },
+    {
+      "index": 31,
+      "source": {
+        "path": "src/env/data/video_hard/video31.mp4",
+        "git_blob_sha1": "8da17fd7733bcd81798639e41c880d3873dc5519",
+        "sha256": "1549b8ed6753c9a39653174e66e775e822de8fbe2de1298a170acc642dac92f4"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "42ca945889fb6b0502f4ac2e20d354de4c57fdde53e7eec64b7a12014f374528",
+      "file": "assets/video_hard/video31.npy"
+    },
+    {
+      "index": 32,
+      "source": {
+        "path": "src/env/data/video_hard/video32.mp4",
+        "git_blob_sha1": "773624486fe700d9ced18feaeebe65de1e766da2",
+        "sha256": "616d1a6355bda3917abe9841a0d4d239e8cb163828ae4e1001a7ba73a6060c46"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "5f8511073665417371afca621c01c33c6bf87825647c2cb1d0a7d24b26e28149",
+      "file": "assets/video_hard/video32.npy"
+    },
+    {
+      "index": 33,
+      "source": {
+        "path": "src/env/data/video_hard/video33.mp4",
+        "git_blob_sha1": "b830ffba3c9dc1a119576942f595db5f5f24d8ef",
+        "sha256": "1acccf41fc40bd548172e402696013e477a550e4ceaabe2a9e42a05e9605cb6d"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "5ad59c0b6555b8c24f3eec2eab549877d3363c83bfc8df7fb2b4051fe679d420",
+      "file": "assets/video_hard/video33.npy"
+    },
+    {
+      "index": 34,
+      "source": {
+        "path": "src/env/data/video_hard/video34.mp4",
+        "git_blob_sha1": "b6a106c1c72444ca97dad0dd4bf698716f89fed1",
+        "sha256": "689da46b4af1e59a28232596b491d07066dc179aacdfe8ca72aacabe1194d738"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "5165f57077ab970cfc6d6ba51f6166e9dd1b36876877142a6891127412d93320",
+      "file": "assets/video_hard/video34.npy"
+    },
+    {
+      "index": 35,
+      "source": {
+        "path": "src/env/data/video_hard/video35.mp4",
+        "git_blob_sha1": "5dcc8154153a1d5a8632fb5b50087e344ee1c77b",
+        "sha256": "5f0afc91ac55bde6028e8b52848efcb078b5dd23cccf35730e313cc9b78a944d"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "d1e1efa9eef682e70bdb7b83107108d6eea06c08ce67a9714a154692b257343c",
+      "file": "assets/video_hard/video35.npy"
+    },
+    {
+      "index": 36,
+      "source": {
+        "path": "src/env/data/video_hard/video36.mp4",
+        "git_blob_sha1": "8fb2af447a27cee688932b328117937c98e5d3f4",
+        "sha256": "b5f2568263d2c23e5c02317af09d3c04cd67006eca88839777ff447f9f3e8ef2"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "7549300a078094aeb7e3fe19ef7370204413fd7cd5fc944a40d75a87bebffdd3",
+      "file": "assets/video_hard/video36.npy"
+    },
+    {
+      "index": 37,
+      "source": {
+        "path": "src/env/data/video_hard/video37.mp4",
+        "git_blob_sha1": "23c1277a7aef34160e837e8afb8527e3fa7241db",
+        "sha256": "097c3626110a374259bd644ccd3b5a9ce157cfb868f5cdad9be85423a4a19a0c"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "4e4bfa6c00eca55ae81e9b64fe0a9f652c464752e49c49554d06fb141983bf1c",
+      "file": "assets/video_hard/video37.npy"
+    },
+    {
+      "index": 38,
+      "source": {
+        "path": "src/env/data/video_hard/video38.mp4",
+        "git_blob_sha1": "5d4ad99642df4393fa65c79e693f723ba5ceeeba",
+        "sha256": "c33291fadbb3f056967df3c6b3b90d5612b938cd62d4f801243e3dab55e87b81"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "4cdd727017c2264147362ea9698f806b89cc5300791c806e7a10c15f8e5439b6",
+      "file": "assets/video_hard/video38.npy"
+    },
+    {
+      "index": 39,
+      "source": {
+        "path": "src/env/data/video_hard/video39.mp4",
+        "git_blob_sha1": "c099456384483e6463457b0bb9811eb1f8676125",
+        "sha256": "e41bf4e017d5f7abf23b61bb7ddf523000b6a542d7a8c5bab1d9b48670db3e94"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "f5c1a02ecea8a512a2d8aa7a2ca6682282082defe52dec06544ea129353440be",
+      "file": "assets/video_hard/video39.npy"
+    },
+    {
+      "index": 40,
+      "source": {
+        "path": "src/env/data/video_hard/video40.mp4",
+        "git_blob_sha1": "2c6c07c0fcd14c7138e95ed866a37e90e1db9d67",
+        "sha256": "6358f4e23eee458dc76f0fc8b1bdc7e13f1c73106acc4edc0815cdcd01d60a16"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "e5af2cd361a5d5f26afe7c07b12f2a08ed88ff9db757c44be17e57e7be2b7019",
+      "file": "assets/video_hard/video40.npy"
+    },
+    {
+      "index": 41,
+      "source": {
+        "path": "src/env/data/video_hard/video41.mp4",
+        "git_blob_sha1": "7eda26a52baed1e000c0f1c72877614eadb5c777",
+        "sha256": "c92f370f6f4dd8c8124d36ca2572379d46f768bfb1673c161b3c4fe1796ef2fe"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "87452e6ece99652ea1323bcc4c624ea65ab06d0abe2767a2ee9d4ca4c2d9e62f",
+      "file": "assets/video_hard/video41.npy"
+    },
+    {
+      "index": 42,
+      "source": {
+        "path": "src/env/data/video_hard/video42.mp4",
+        "git_blob_sha1": "8d8cc0240938032cdfc20a9ed0aa5b74c373926d",
+        "sha256": "c0d38eeb01242a99d548ddeaa3818e40fbf6bddabea00245cc97c8a3fe906fd4"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "17812f5702eda0fa14f3d423510c1641252c39e3b7fbd2bdd87df8a2b5f34c9e",
+      "file": "assets/video_hard/video42.npy"
+    },
+    {
+      "index": 43,
+      "source": {
+        "path": "src/env/data/video_hard/video43.mp4",
+        "git_blob_sha1": "6fe02cdf0a95bb0a9f98e47381ead2170a7a00af",
+        "sha256": "438c26838c525f47b50bffd97db7c5f0ebec58388058fcb23a764d4968f870a2"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "a37c51234cdd15be4fc1b6b93dc339c37244c4973f8db5e4066441a6c5a1f883",
+      "file": "assets/video_hard/video43.npy"
+    },
+    {
+      "index": 44,
+      "source": {
+        "path": "src/env/data/video_hard/video44.mp4",
+        "git_blob_sha1": "0d8ed5d05efa899d9e1ce5655fe76d91245abd63",
+        "sha256": "c06a0a45f569bcec78ca3937f96fb2b020d07e09b4476709508174035de284c0"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "fd0de02eeaefd19c2eedaa750ac6aaab6c6c1461d262dae6dfe66026cde1b99b",
+      "file": "assets/video_hard/video44.npy"
+    },
+    {
+      "index": 45,
+      "source": {
+        "path": "src/env/data/video_hard/video45.mp4",
+        "git_blob_sha1": "d68db7dbc18f4dd7a59be45eabf86375da6dd29c",
+        "sha256": "ba1b2ade3becf938d9f3df8d58dc54c62c243d7de88e3c060ab889baf8c65508"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "25eed404019c1d35513bf08d5954431e7a1b7f64b9d577af404d40d198f8da1a",
+      "file": "assets/video_hard/video45.npy"
+    },
+    {
+      "index": 46,
+      "source": {
+        "path": "src/env/data/video_hard/video46.mp4",
+        "git_blob_sha1": "99dd6ec8ee45f599131fa6a506db4aa38bdb6058",
+        "sha256": "9bf35ffe800b8a91469bdbc32b508080258daa5abdb7c190d98feee57b3327a2"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "c6b6f82c736cd9ea30ddb1d5684b778596961c7dd7a6fe60846fd8773bdc5e31",
+      "file": "assets/video_hard/video46.npy"
+    },
+    {
+      "index": 47,
+      "source": {
+        "path": "src/env/data/video_hard/video47.mp4",
+        "git_blob_sha1": "893c100f9f84053248094c95976bbc76bf219f28",
+        "sha256": "74cb243fb03739a28a809e08e4f7c1caf58b25169bf5a318c0ceba702808c65b"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "9107a8ed69e070332c355d6b35c74971004714a6a16acd4a68198ec8e066365c",
+      "file": "assets/video_hard/video47.npy"
+    },
+    {
+      "index": 48,
+      "source": {
+        "path": "src/env/data/video_hard/video48.mp4",
+        "git_blob_sha1": "583b65e07f1d93693a3ba12f5e905e7636d5313b",
+        "sha256": "d5ac59bfc71ad92807d2f5a5f7be3a77ff4d08fac8077f97111be0230f5404bc"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "03eac7a39a4ad2752119680f46ac6c3d2b59f14900be8ed6df675f8608708713",
+      "file": "assets/video_hard/video48.npy"
+    },
+    {
+      "index": 49,
+      "source": {
+        "path": "src/env/data/video_hard/video49.mp4",
+        "git_blob_sha1": "6f2132c8c5ac4651302b928d494c4b19892f778e",
+        "sha256": "367f67adb75e0a899cea1b79928215779f12da535c01a58e0101644d9cb8f36c"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "97f1c795c2cc68dafd0c48a23d742f2cfd4e0d7cf2e3ec336106b9c17f1b891f",
+      "file": "assets/video_hard/video49.npy"
+    },
+    {
+      "index": 50,
+      "source": {
+        "path": "src/env/data/video_hard/video50.mp4",
+        "git_blob_sha1": "614a30cf42d0492b6b88216d0e21d440c38f9fbd",
+        "sha256": "e5151de29389f5e49b9a788e660aa2839e4f99b39f92b448857effb105cc06d9"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "8122565c57224700975f63e33fd8421190de02a9e85b3291b5c861d46ac78258",
+      "file": "assets/video_hard/video50.npy"
+    },
+    {
+      "index": 51,
+      "source": {
+        "path": "src/env/data/video_hard/video51.mp4",
+        "git_blob_sha1": "aa5b91849d67e6f92d0298e4e93c5ef87c73cda0",
+        "sha256": "caf4403f1116a03269721d7e45b444fd36c56da9fef59c7181a3252ad03af62a"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "87d7bba2667f82eb4a1e7551a3c80fb857ca5fc63fdafbd794bed7a90a453747",
+      "file": "assets/video_hard/video51.npy"
+    },
+    {
+      "index": 52,
+      "source": {
+        "path": "src/env/data/video_hard/video52.mp4",
+        "git_blob_sha1": "552162ff5c6262f0a2db5fd88b5af39761e99391",
+        "sha256": "fe887aa170401bfd36d7fcf9ea1d1bcabda538ba44eef9198150bd15f09f3644"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "21776a01f86afe9a114adb8aeef2236413a14f8d388ba46c8f7370dcbbf08965",
+      "file": "assets/video_hard/video52.npy"
+    },
+    {
+      "index": 53,
+      "source": {
+        "path": "src/env/data/video_hard/video53.mp4",
+        "git_blob_sha1": "584afaa2eaad0221c8564a4c97172561e511b736",
+        "sha256": "90afb401a0176e12ccdb9639c0d891176571a87d656eedf70c49364ff10ecc93"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "eee336df1509bc597e6c6da87d2895c551447f8639ec5b1cd639d6cea80a8591",
+      "file": "assets/video_hard/video53.npy"
+    },
+    {
+      "index": 54,
+      "source": {
+        "path": "src/env/data/video_hard/video54.mp4",
+        "git_blob_sha1": "63412034ad6d020da01fcc1a45c366f05bb9d8dc",
+        "sha256": "b7617fd1dc53fb2081eda1af9722dc824992276ba8688e429eedbeb208731219"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "bcba90f357472f12f4b457b50d4bcafc4f3a62a02288cbf245b0d6cd4efb21b6",
+      "file": "assets/video_hard/video54.npy"
+    },
+    {
+      "index": 55,
+      "source": {
+        "path": "src/env/data/video_hard/video55.mp4",
+        "git_blob_sha1": "e6356d3fc3bc62f71cf793277ea45cd236c3fad4",
+        "sha256": "b652fffc85117c4fa086026a120fe37dab09fc51c2c8f70f16cfda7fb3b2256c"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "84613db2349da1840a853aa7f72f41fbe256310ddfb8a3d9c1844bc25a116310",
+      "file": "assets/video_hard/video55.npy"
+    },
+    {
+      "index": 56,
+      "source": {
+        "path": "src/env/data/video_hard/video56.mp4",
+        "git_blob_sha1": "bae53c60c3557b9a8f3953287e7adf285f05bb8e",
+        "sha256": "863a1988063ebc2e70a0a64deb730a3a395f59cf13f472721a8e4f7407456dc6"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "01527b23e122d764167402c42a2de67b3b431176406631ccebb998757c231cac",
+      "file": "assets/video_hard/video56.npy"
+    },
+    {
+      "index": 57,
+      "source": {
+        "path": "src/env/data/video_hard/video57.mp4",
+        "git_blob_sha1": "9cbb1aa99d91f596f69ab35377a72b29a9837521",
+        "sha256": "e41ddc42051d003c17a8fdc0378be99aa85f8b2433dc79dad5bc5c07ffeefd02"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "284f1c5323eb8bc6c94f6f158fd71c30cd68e9c986ef8118f320399b906d4d4e",
+      "file": "assets/video_hard/video57.npy"
+    },
+    {
+      "index": 58,
+      "source": {
+        "path": "src/env/data/video_hard/video58.mp4",
+        "git_blob_sha1": "c36a2276a665a458b09215c9cdeb604923c9db92",
+        "sha256": "28f44a30c84efc6f1b62e2fe0c04e1399adda30ee89cf4820caf6470bdd70fd4"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "52292d808f9e3e19313661d76441dc1d8b78ac47ad87af529599f0b4afb58445",
+      "file": "assets/video_hard/video58.npy"
+    },
+    {
+      "index": 59,
+      "source": {
+        "path": "src/env/data/video_hard/video59.mp4",
+        "git_blob_sha1": "fad194d8a5505cfa8b48b183465323881ff1e246",
+        "sha256": "6185ebbb6dae09bb8dffeeda0be9772045096ffbdd2adc55dff309134756186f"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "fa782257a1ffaab172ac6c69d8f8ef772a14797a8e68dfb2da36e99cd5327dfc",
+      "file": "assets/video_hard/video59.npy"
+    },
+    {
+      "index": 60,
+      "source": {
+        "path": "src/env/data/video_hard/video60.mp4",
+        "git_blob_sha1": "12e29e87181981b056e43d3ec293c8610f36ca28",
+        "sha256": "a1a70b3a512a873aa9864b98e45070f98126e4793f6ae3286f832fd6c8a7ae15"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "5d5be583cc40f27f9125a27278ef438473221ef23a8c1cf09cbf42f6c12dbd21",
+      "file": "assets/video_hard/video60.npy"
+    },
+    {
+      "index": 61,
+      "source": {
+        "path": "src/env/data/video_hard/video61.mp4",
+        "git_blob_sha1": "33058ca89fbb969166acf931bb77abfb88581128",
+        "sha256": "bb7e4781557a1e618e90d36926695f6c34f165abbee5809341b0667c51340901"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "b6c18505cf385b343bb89b9c2b08c6efa61835c80e45657a3213a04eb4bfc264",
+      "file": "assets/video_hard/video61.npy"
+    },
+    {
+      "index": 62,
+      "source": {
+        "path": "src/env/data/video_hard/video62.mp4",
+        "git_blob_sha1": "52455f234b510b25d9eaa93c4f03bf79fad7c1ea",
+        "sha256": "29ee8a12a01cf23b06c558f3ba30593758f758201460d1040f5c4aa81cec16f7"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "d5e739fdcd929f42349ceb3a962d15d1263ccdb7d4ba9a9dcddaf988721c09eb",
+      "file": "assets/video_hard/video62.npy"
+    },
+    {
+      "index": 63,
+      "source": {
+        "path": "src/env/data/video_hard/video63.mp4",
+        "git_blob_sha1": "1465ee181bd078e55f63fcb64044fab5d4c73f7b",
+        "sha256": "f4c79755b1544443080b93f2928db2eb01897298d2b865b101ea7a41e64d83f4"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "9ca6f886fc338b817cf181c50a6fb300143dae1830a23f780cf04ec078d94fae",
+      "file": "assets/video_hard/video63.npy"
+    },
+    {
+      "index": 64,
+      "source": {
+        "path": "src/env/data/video_hard/video64.mp4",
+        "git_blob_sha1": "2a53b98aac944124a6f597bbeac209e7bc5b55c0",
+        "sha256": "13661a3babb45745217a2685c8d5ddf38c947d4deab357f8928ee33075e0039d"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "127efb73f253eb10f2a73d1dd47c04a0ab5d1455dd127794e44b62f9da476ae1",
+      "file": "assets/video_hard/video64.npy"
+    },
+    {
+      "index": 65,
+      "source": {
+        "path": "src/env/data/video_hard/video65.mp4",
+        "git_blob_sha1": "356c96a343ce1be3b717316585c7a8da707854d9",
+        "sha256": "12e52dbeb2f610129d4098ca2262746db00764cfec664a84010672c7948eb442"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "821df9d0a709ddbaf8e9b725b9b9c057181aa7fcb3724bc253c9663a8d315a60",
+      "file": "assets/video_hard/video65.npy"
+    },
+    {
+      "index": 66,
+      "source": {
+        "path": "src/env/data/video_hard/video66.mp4",
+        "git_blob_sha1": "f1bc360df3d1eb9c41ad1bfc2008b93f0588eeb6",
+        "sha256": "d6923f46bb4699a3d7fb0311ae166b9b48492cdaa924923a1d5d0f06a8d33d65"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "b5c208bbf0431807d6eed0a21c23b69e0286c2aa9c613f71b3ff6f6b755d06d0",
+      "file": "assets/video_hard/video66.npy"
+    },
+    {
+      "index": 67,
+      "source": {
+        "path": "src/env/data/video_hard/video67.mp4",
+        "git_blob_sha1": "a133341b735670479dfd77f10c6a6abea87dd498",
+        "sha256": "1d870680eefb407ba2be9ae93d270df6aa0a19c952d09e60420a820c8956300a"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "33fbb81410079ddf13a7b205cc3e31fb699984c1bcf80b6990e1799820b8c2c4",
+      "file": "assets/video_hard/video67.npy"
+    },
+    {
+      "index": 68,
+      "source": {
+        "path": "src/env/data/video_hard/video68.mp4",
+        "git_blob_sha1": "297987cedc5c8789827b38d9149a7debe439580a",
+        "sha256": "4275a58df2db78bfcedef82dd51ee248acae79083a0044a2bf562d0de2489e8d"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "62d54dc61bb7f74b1d80a8f7c8e779e6876019ccb78e250c8fbe00ac636f3ca5",
+      "file": "assets/video_hard/video68.npy"
+    },
+    {
+      "index": 69,
+      "source": {
+        "path": "src/env/data/video_hard/video69.mp4",
+        "git_blob_sha1": "69b6a3bae53b7276769347ec0d4a963702462eaf",
+        "sha256": "98136841a0ab49c032b5351e4f743c08fe3217fb26f140ee365c6d0756521aa0"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "d0788f932f73bf9f28faedb09dcb5b240b9de93056a4f89f3fe9dc3c864ea831",
+      "file": "assets/video_hard/video69.npy"
+    },
+    {
+      "index": 70,
+      "source": {
+        "path": "src/env/data/video_hard/video70.mp4",
+        "git_blob_sha1": "bdb3cc23716651f3bb270a0f74ca45ab342e8212",
+        "sha256": "a9a0ad599a63e06a1c4a54b3e2909a1477d2ebc25fd0702c924e7458fba282b3"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "9eada09e95222cdd8b263853ed99a9c4652cafb166999d01d457688927cfdff6",
+      "file": "assets/video_hard/video70.npy"
+    },
+    {
+      "index": 71,
+      "source": {
+        "path": "src/env/data/video_hard/video71.mp4",
+        "git_blob_sha1": "190968b5aaddb7c7a8593e00b1b9f8c473960473",
+        "sha256": "23ccf65fadf8d4d3ef0fccf0bd02c6eadbbad20f7df484934b5b81c3eecefc09"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "b2414300cb4910a81d1d4770bf7bd8d06c0c2b573557613adf080ab5878bd4c7",
+      "file": "assets/video_hard/video71.npy"
+    },
+    {
+      "index": 72,
+      "source": {
+        "path": "src/env/data/video_hard/video72.mp4",
+        "git_blob_sha1": "21c69587df387435cb92d0015a2d21ea3aca7d11",
+        "sha256": "4dc2b197c42ef70ffd1621dcb5cc8c6fd86de919fce6fb27428c4a983b14d809"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "1ccb0c5f15325701e6b6e240c87c4aed51390d1e13c3af3f8c31eda44208353f",
+      "file": "assets/video_hard/video72.npy"
+    },
+    {
+      "index": 73,
+      "source": {
+        "path": "src/env/data/video_hard/video73.mp4",
+        "git_blob_sha1": "ce350ff12dfd742ebb2bcd171e2418fdd66b3b36",
+        "sha256": "ba8b9f48961d8494256f7207fbf0320734f900e3bf2fb7e6b4477a2cf0ec46e6"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "df8eecb378efeea1dc7cba8f860701b967adfe87799b42561ae0810f4ffcc9b2",
+      "file": "assets/video_hard/video73.npy"
+    },
+    {
+      "index": 74,
+      "source": {
+        "path": "src/env/data/video_hard/video74.mp4",
+        "git_blob_sha1": "7a7d1ba023bd2b079e8bcc54adb09ad0a76e1b49",
+        "sha256": "5051d78da2d7c594c3bfe8c1fe2012adaffba2ff2744c556c16bab177da955c6"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "7b64a577452f8b1fc6ac3af047b1292a7b00de6d63a7df22a09509bb2acbb846",
+      "file": "assets/video_hard/video74.npy"
+    },
+    {
+      "index": 75,
+      "source": {
+        "path": "src/env/data/video_hard/video75.mp4",
+        "git_blob_sha1": "7510200f0a2ee2d5a896722a9c6be91f65b56a41",
+        "sha256": "4435075280bd70bc85761c3f91c066356d0bb67fdb33ea551631447e148cb14b"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "f84da652db8aa22a1bcbdbac0e0a8bcdbdfd1022d2bc357c5e7be1a08078d668",
+      "file": "assets/video_hard/video75.npy"
+    },
+    {
+      "index": 76,
+      "source": {
+        "path": "src/env/data/video_hard/video76.mp4",
+        "git_blob_sha1": "533a54265e27d108b77d68cf8b06fd69757f8c1d",
+        "sha256": "13f08d6243a9e318d4cebf6f98f954617fe396c7b7bba953fad4c71f200ef814"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "8298d3332324e26f271da3bdd036e64319632deb5c74e3f8a5924902c1b9a940",
+      "file": "assets/video_hard/video76.npy"
+    },
+    {
+      "index": 77,
+      "source": {
+        "path": "src/env/data/video_hard/video77.mp4",
+        "git_blob_sha1": "0de8222512ccb9ded75f3bd944121064536b848f",
+        "sha256": "ce2d6100330041ab98e1c18f6c7e765b86e3a490355f270295efa141f92dc884"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "2aa3010ccc39c8749737aef678d3d69692dd8b869fe7c542bbd65de6672afe64",
+      "file": "assets/video_hard/video77.npy"
+    },
+    {
+      "index": 78,
+      "source": {
+        "path": "src/env/data/video_hard/video78.mp4",
+        "git_blob_sha1": "b4b9d296319b19a774741627fc16a11929312738",
+        "sha256": "2cfb047212b8804f0a7ebae5603598a6e7baa921d3a8ed97ffe3ab0f42424fb4"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "c6a8162e7a234f75a86e9df6a19a219944e28ae261002a6f06012ad1db89e828",
+      "file": "assets/video_hard/video78.npy"
+    },
+    {
+      "index": 79,
+      "source": {
+        "path": "src/env/data/video_hard/video79.mp4",
+        "git_blob_sha1": "c4c2dd96dd094d9b471b08e506d2d10a0eaf45b5",
+        "sha256": "62d4b4b50409bb241d828c571db44cd6e77ef90498ed5dc864c2b05a61c2675a"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "62a88c731f14ec6b691b391944344636e13040698ebef7f2929fa6567f08acdc",
+      "file": "assets/video_hard/video79.npy"
+    },
+    {
+      "index": 80,
+      "source": {
+        "path": "src/env/data/video_hard/video80.mp4",
+        "git_blob_sha1": "648e780702c46c0f4a035619910b291dcc6fe460",
+        "sha256": "0f577578d017f01ccbb63960b0d3d960d616bfa8142618fdaf8664ea3a705eb2"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "0452d1e9129a64e3a34447e4aca8fa05298a1770470c2c3496bee81b706a8083",
+      "file": "assets/video_hard/video80.npy"
+    },
+    {
+      "index": 81,
+      "source": {
+        "path": "src/env/data/video_hard/video81.mp4",
+        "git_blob_sha1": "61a56320bd0baf82b93c6ebfdee4e572e9621042",
+        "sha256": "8f0c419e8154575a5da2ae002f115fff3b49db115a0200c930a5c6e55083d0fa"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "467ec2e7058b3be5af0ce4baee32a9b4feac0950ea011de0049ff9f8fa8eacbf",
+      "file": "assets/video_hard/video81.npy"
+    },
+    {
+      "index": 82,
+      "source": {
+        "path": "src/env/data/video_hard/video82.mp4",
+        "git_blob_sha1": "b1020246786e629d1d8333ca1dea7054613c3222",
+        "sha256": "2d49581ccfcd2a881a45bf53c5e833fdc83746e102f7e9663a0e3cdbaf0d4c53"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "acaa74424357e5ce245c02b77e03f67581913371d11d43543c87c570c39ae807",
+      "file": "assets/video_hard/video82.npy"
+    },
+    {
+      "index": 83,
+      "source": {
+        "path": "src/env/data/video_hard/video83.mp4",
+        "git_blob_sha1": "1e509baa4d086e3d2ec1cbba918256fcb21f863d",
+        "sha256": "3de4d6bf790ca26f7698f3e0a508275c429a60930eb645baed5b377ece2ada85"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "efa9eb39e5c01ef33d97a050c582f85cb80877359876a01b2532b5b1bb8d4221",
+      "file": "assets/video_hard/video83.npy"
+    },
+    {
+      "index": 84,
+      "source": {
+        "path": "src/env/data/video_hard/video84.mp4",
+        "git_blob_sha1": "b1e7ca8585941dd388dfa4608d11c8f0535cad2d",
+        "sha256": "b4aca611bdc083d9b71dbfa5b0208bdc4e106df3ba81bc629c0b9df67a656033"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "a058e12b01f6e1fae773c8aaaa953e4768a12f786615c6a51823c9f3a3ad21cf",
+      "file": "assets/video_hard/video84.npy"
+    },
+    {
+      "index": 85,
+      "source": {
+        "path": "src/env/data/video_hard/video85.mp4",
+        "git_blob_sha1": "833dc6bfd9045459d1cd7852059915edc5b3a811",
+        "sha256": "6bd36667a38be07bd33bd623b0b2dc3c85785c8749b0acf41442852d5d2fe556"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "3868aed03f12a7658261ebefad41c99007374ca978ec5dd874f24ddb5ddd168a",
+      "file": "assets/video_hard/video85.npy"
+    },
+    {
+      "index": 86,
+      "source": {
+        "path": "src/env/data/video_hard/video86.mp4",
+        "git_blob_sha1": "50573fc599c81ee31a9e484a9c4d005f2a0250ff",
+        "sha256": "bba83b38ef96ab22dc3a585dbc7ffe2c1d2532a39644d8ad409e4ed7692aee6e"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "cc08e0fc3dc3ced618cf5e9bf9755c322febfd9c89cf9c5f581b7e4c940a589c",
+      "file": "assets/video_hard/video86.npy"
+    },
+    {
+      "index": 87,
+      "source": {
+        "path": "src/env/data/video_hard/video87.mp4",
+        "git_blob_sha1": "5073d1a63cc0eb118d16e3266f93a4a4fee43f34",
+        "sha256": "6bcbd64cca1fcba960c141c01dcd6c527f1caddb19812e995c3a052e9c9985e4"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "e84ba0573167383be6da97ebce2b2c4c8c2124b216f99dc599ce7423573276b9",
+      "file": "assets/video_hard/video87.npy"
+    },
+    {
+      "index": 88,
+      "source": {
+        "path": "src/env/data/video_hard/video88.mp4",
+        "git_blob_sha1": "6768c35beb8b52470b91865a46e5032902d75160",
+        "sha256": "6ec28868ca0945949a6cbc244fd35a61376c96a26f5fce9a375fdc1b261deb0f"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "95db13dc7390328d9a53a1d0cc7392fa37f3b7cc531416e865b2156e263a79d6",
+      "file": "assets/video_hard/video88.npy"
+    },
+    {
+      "index": 89,
+      "source": {
+        "path": "src/env/data/video_hard/video89.mp4",
+        "git_blob_sha1": "47f985126eacd77b1610c966cd146bb2043e386e",
+        "sha256": "1cda6e6061827ad333455a13dc720666210df8b743fbb56d7a71b21b5f7f71f6"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "443185a5f79e7697c1441c3c84a943849a27709602b8cbb4ee2bbcf13ed5b211",
+      "file": "assets/video_hard/video89.npy"
+    },
+    {
+      "index": 90,
+      "source": {
+        "path": "src/env/data/video_hard/video90.mp4",
+        "git_blob_sha1": "c772678999aa8fff6a962588765d93686dce4781",
+        "sha256": "dbb7ac5d4980435bb6128cbd14a1f9aec356fd645c3d513a7e178485398b5623"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "2945145681a72344717a29a4d9e03f0155e3023a1ef4bd8d574a70af4836705b",
+      "file": "assets/video_hard/video90.npy"
+    },
+    {
+      "index": 91,
+      "source": {
+        "path": "src/env/data/video_hard/video91.mp4",
+        "git_blob_sha1": "a4e60e9801787f140aec06be9c8786494e9fbcab",
+        "sha256": "6df4492d9d5dcb00d10b31953ccee115e29c9e0cf9f0df8a7b19c77eb6d17fca"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "df9153649c0b23a82a2ed260fb7427e6072cf322395ff996f0b1c7c75a5e6750",
+      "file": "assets/video_hard/video91.npy"
+    },
+    {
+      "index": 92,
+      "source": {
+        "path": "src/env/data/video_hard/video92.mp4",
+        "git_blob_sha1": "3356ce78a0c1f799fad62d299c27aeb86ef01cff",
+        "sha256": "e7b884a3d049b8ab07ec27a90d6ffec840a6e1beff8a786091b4fd965210b50a"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "a14259b6f7501a74ddf0d546667abaadf377975b3ddea2a33ae43c636d6939c9",
+      "file": "assets/video_hard/video92.npy"
+    },
+    {
+      "index": 93,
+      "source": {
+        "path": "src/env/data/video_hard/video93.mp4",
+        "git_blob_sha1": "37b3845d84d1e6914bbacbb8def3185d05d2ac47",
+        "sha256": "1f2a182605e8780e2898423ef05ce75312ce335cc366d73fec38b06b2847793f"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "cf26ebb1038d7584f25001a2b82fde24c744d46d34f5963640b09e0ed2ea6667",
+      "file": "assets/video_hard/video93.npy"
+    },
+    {
+      "index": 94,
+      "source": {
+        "path": "src/env/data/video_hard/video94.mp4",
+        "git_blob_sha1": "98398a8f2b386ffc24fd87b6b23efe3bcd0b5660",
+        "sha256": "61f7c1c74d21b70769630565dae7ca05a886c5772b47a1306d7dcb643d1ef5f5"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "3167209313be559154d559cb7049f5a27a56beca02bffc75ea301dd83c0c631c",
+      "file": "assets/video_hard/video94.npy"
+    },
+    {
+      "index": 95,
+      "source": {
+        "path": "src/env/data/video_hard/video95.mp4",
+        "git_blob_sha1": "7cfa24b51438f364bfe3666692d606ce53b860d4",
+        "sha256": "e1c8a1e3361a674a188be78d9b80e25535721508931d3236716eb1323d70b4d9"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "3ee58dfe375ee1ae368f0a95bbb6798585f70b20b0570847aa4a965bc730fd33",
+      "file": "assets/video_hard/video95.npy"
+    },
+    {
+      "index": 96,
+      "source": {
+        "path": "src/env/data/video_hard/video96.mp4",
+        "git_blob_sha1": "8615f2a81b95288886eca37e086d9b2dae2e6319",
+        "sha256": "840fd6f558177af921f20ed962486be88052beba5669fd82eb544820dd8db923"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "8ec7330010737f858df9e2f2e5757ad63a6546f80fa0720f1096c2a41340b5c5",
+      "file": "assets/video_hard/video96.npy"
+    },
+    {
+      "index": 97,
+      "source": {
+        "path": "src/env/data/video_hard/video97.mp4",
+        "git_blob_sha1": "60573f04b111d72dbb96f41a565f8fe169fcb026",
+        "sha256": "420c12df563c8d4515a0464d67c4ca8b77829b5f07e8fde0245703955d0e00ba"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "122775c90419469421248361ee09a7d505769e2082b388dfe6560096993bcedb",
+      "file": "assets/video_hard/video97.npy"
+    },
+    {
+      "index": 98,
+      "source": {
+        "path": "src/env/data/video_hard/video98.mp4",
+        "git_blob_sha1": "1b492f63e8b61fa1830bff7b0958e7d18684f2d5",
+        "sha256": "7ce06f22eddab12a8c005d56e8503985d3c72e2013558c5a9db87d8ad3de356a"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "9d4d51733faea848f11e0dececb362056763fe9d172bf1772b29b6df99f994db",
+      "file": "assets/video_hard/video98.npy"
+    },
+    {
+      "index": 99,
+      "source": {
+        "path": "src/env/data/video_hard/video99.mp4",
+        "git_blob_sha1": "a7413bc08d0e7285941999488eac4ed7afb84d26",
+        "sha256": "ae03438585411a3b7691c8ac870cb813722c26feb4f82a0a590cfc7db3f5f0d4"
+      },
+      "frames": 500,
+      "source_fps": 25.0,
+      "shape": [
+        500,
+        224,
+        224,
+        3
+      ],
+      "sha256": "52f0a58b9fc5e44ea595f372f42350dea5e820d178baa4c15072c4db34b9e146",
+      "file": "assets/video_hard/video99.npy"
+    }
+  ]
+}

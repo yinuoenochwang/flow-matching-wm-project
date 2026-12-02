@@ -1,0 +1,35 @@
+{
+  "task": "reacher-hard",
+  "source": "Valid outgoing training actions only",
+  "train_episodes": 798,
+  "training_actions": 399000,
+  "action_mean": [
+    0.0016384035116061568,
+    0.005077762063592672
+  ],
+  "action_std": [
+    0.49548962712287903,
+    0.502069354057312
+  ],
+  "state_mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "state_std": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "proprio_mean": [
+    0.0
+  ],
+  "proprio_std": [
+    1.0
+  ],
+  "median_training_trajectory_actions": 500,
+  "dataset_manifest_sha256": "7682d1bd1901b7973be5a524f055749d417e8e5f5ad411249a18e166f3edc4c7",
+  "identity": "921d372636705df1c53f8c4168f6e0681537a952d8eebe7bd139d52b8eb755e1"
+}

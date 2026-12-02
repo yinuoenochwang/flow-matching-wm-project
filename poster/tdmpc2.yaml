@@ -1,0 +1,63 @@
+seed: 0
+wandb:
+  entity: null
+  project: tdmpc2
+  name: null
+  mode: disabled
+env:
+  name: og-point-arena
+  kwargs:
+    image_size: 224
+  sync_only: true
+dataset:
+  _target_: poster.dataset.load_training_data
+  task: og-point-arena
+model:
+  encoder:
+    _target_: poster_td.models.tdmpc2.TDMPC2Encoder
+    direct: true
+    trunk:
+      _target_: poster_td.models.tdmpc2.Conv512Trunk
+      image_size: 224
+      num_channels: 32
+      shift_pad: 3
+  predictor:
+    _target_: poster_td.models.predictors.MLPPredictor
+    mlp_dim: 512
+    out_act:
+      _target_: poster_td.models.tdmpc2.SimNorm
+      dim: 8
+  image_size: 224
+  latent_dim: 512
+  simnorm_dim: 8
+  mlp_dim: 512
+  num_bins: 101
+  vmin: -10.0
+  vmax: 10.0
+  num_q: 5
+  q_dropout: 0.01
+  log_std_min: -10.0
+  log_std_max: 2.0
+  action_bound: 1.0
+  action_scale: 3.0
+  tau: 0.01
+frameskip: 5
+training:
+  seed: 0
+  batch_size: 32
+  epochs: 50
+  save_every_x_epoch: 5
+  num_workers: 4
+  horizon: 3
+  reward: sparse
+  goal_future_env_steps: 100
+  lr: 0.0003
+  enc_lr_scale: 0.3
+  rho: 0.5
+  discount: auto
+  episode_env_steps: 100
+  consistency_coef: 20.0
+  reward_coef: 0.1
+  value_coef: 0.1
+  entropy_coef: 0.0001
+  grad_clip: 20.0

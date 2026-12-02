@@ -1,0 +1,61 @@
+{
+  "conditions": {
+    "original/og-point-arena": {
+      "test_bank": "83d5f106d223d0e072e69af1f66f69985d6fa434b8286ae82199b1b900812c8c",
+      "normalization_sha256": "af567b1bd0ee1f2a56e5fcb403d320e7fdc5bca46f3dcb2e9bd462dcf48d8341",
+      "source_dataset_manifest": "8963b97367b0e67bd53821be3919e48f838e5fff93ca25f51333c343975ee975"
+    },
+    "original/og-point-maze": {
+      "test_bank": "0dc8d0e3460830b89f56baff7d519df508de10895775c3918db8d4d8f465548e",
+      "normalization_sha256": "a363e0058375286373cd3acb71522852371ecaadef051536600a147103c1d460",
+      "source_dataset_manifest": "db974d31e6f3d15d83388cca40d8ac89d122afbacd3c49d4272f74825b3c8344"
+    },
+    "original/og-point-bottleneck": {
+      "test_bank": "be53f4e1331cc340dc0c531a472b3a86a18b3adc8a2361d05b0935b1fb132189",
+      "normalization_sha256": "42d982694309a962afab9f2d22f5da7b55450895db41b9a4e54f49b31b305e99",
+      "source_dataset_manifest": "5d819bbfd3a38ef04d3ea48688ca12bd018d3dd731b03f8d908e99de05e81cfe"
+    },
+    "original/og-point-circle": {
+      "test_bank": "2d05be6dff6084de0f899882b809f7d25185d46e0ad19c0b4064ac3c828cb0d4",
+      "normalization_sha256": "917a8a5309528f25297286e2563dc6b2d0fd7cd894e1fc1bb2bfdbab79ee9d7e",
+      "source_dataset_manifest": "136d92abd27aabd049d04e3b96b461abda494adf8205e8787c84caaef6f30808"
+    },
+    "original/og-point-spiral": {
+      "test_bank": "13d3a43680bfa0e39ec5f229893258ccc9410ee23564db52a1e1335fa663b02d",
+      "normalization_sha256": "f07c6e5eb24068c928d1ee0310e60563ca9ab2ec8f1b6fe7e56b6e1ac7ee2858",
+      "source_dataset_manifest": "e818d768f125887237f2c1c0fa55fdbf80d04eed47717c22fcb21e43c6b8ce42"
+    },
+    "walls/og-point-arena": {
+      "test_bank": "2014c07d8ce289abb3b0af85886b4ecbbc0aad7c446bdf4b9c3b767f11ecb782",
+      "normalization_sha256": "9465907262ffc930dae1fcce648968effb91811899e005559b23bd6ae127e9d9",
+      "source_dataset_manifest": "1ad8e5077a7fe490fe3295895ad1481af900324744a4bced74d831f692ad0df7"
+    },
+    "walls/og-point-maze": {
+      "test_bank": "46e6c5237451260427ad930c337ced107fc68b194698672c8cad34e6a5b782c8",
+      "normalization_sha256": "e7f4744d50b7249f4238aca5b6d215a2143fada4eb9fa5a6031e2e4813035c0f",
+      "source_dataset_manifest": "6231b673aa46ba6ac6252858ef6b92062397ce97f97e6995f9a9c1181dde1fe5"
+    },
+    "walls/og-point-bottleneck": {
+      "test_bank": "0731d4e8afd9fb24362619d972b938f4d145567cf1b3bccbab50a52ec1372e0b",
+      "normalization_sha256": "5ee5a49b53c92a112fec7c3e00983db6241a4112cd6e0d606db18637e5b86bb0",
+      "source_dataset_manifest": "e46f9d33eedec9f1bce20a0e26ab4cc8ce2dda16c1ce2f35d0e072a56472b05e"
+    },
+    "walls/og-point-circle": {
+      "test_bank": "9ed97372d7479c8b924cc367856303bfe89c43d6cded41a3df8784696fc3c88b",
+      "normalization_sha256": "eedbd4795d218eda61a8902f0074b2a3e0158746b44db91758d09fe349bbff09",
+      "source_dataset_manifest": "3d5c20a6c0299afa7e7748accc57161cb3312c55109a93b77b868694b6900c7c"
+    },
+    "walls/og-point-spiral": {
+      "test_bank": "be77cb2dacabe882ee98af0aa953d8a4787e8eab1eae009529f82c291e3a2027",
+      "normalization_sha256": "cd892e48fb83071188dedef177ac23cc6bc760bb0494fd2b677383af5612e3fc",
+      "source_dataset_manifest": "8193ce2b7ca66a96b9cd0a9b7b21811a1253bb1fcd74093e12654efe67df1b8a"
+    },
+    "hidden/reacher-hard": {
+      "test_bank": "930adaec5f08011289247747918825abf959ade962ebd3a7d2d91ee8aeeae1d7",
+      "normalization_sha256": "2f122a31e766f769696d04dfaa804d0382891a6c2614136b5422da4b6a48296f",
+      "source_dataset_manifest": "7682d1bd1901b7973be5a524f055749d417e8e5f5ad411249a18e166f3edc4c7"
+    }
+  },
+  "data_revision": "85a97a03d44f949f9e504ae89d26f310d09dce92",
+  "seed": 0
+}

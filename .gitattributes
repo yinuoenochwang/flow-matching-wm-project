@@ -1,0 +1,4 @@
+results/panels/*.png filter=lfs diff=lfs merge=lfs -text
+results/tables/planning-by-case.csv filter=lfs diff=lfs merge=lfs -text
+results/tables/*.csv whitespace=cr-at-eol
+results/figures/*.svg -whitespace

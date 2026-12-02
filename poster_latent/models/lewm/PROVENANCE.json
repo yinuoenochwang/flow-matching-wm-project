@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/lucas-maes/le-wm",
+  "commit": "8edfeb336732b5f3ce7b8b210d0ba370a09e2cac",
+  "files": {
+    "upstream.py": {
+      "source": "module.py",
+      "sha256": "0b258a9e8dc24c29fcb1e8c50a09ec78b8ea85aeb79e21dd8adf712396646620"
+    }
+  },
+  "scope": "Architecture and SIGReg only; data, training, planning and rewards are jepa-agent."
+}

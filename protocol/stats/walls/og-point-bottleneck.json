@@ -1,0 +1,45 @@
+{
+  "task": "og-point-bottleneck",
+  "source": "valid outgoing TRAIN actions only; no final placeholders, validation or test",
+  "train_episodes": 3960,
+  "training_actions": 396000,
+  "action_mean": [
+    0.0027079300489276648,
+    0.0006663083913736045
+  ],
+  "action_std": [
+    0.5328004956245422,
+    0.5495755076408386
+  ],
+  "state_mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "state_std": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "proprio_mean": [
+    0.0
+  ],
+  "proprio_std": [
+    1.0
+  ],
+  "median_training_trajectory_actions": 100,
+  "dataset_manifest_sha256": "e46f9d33eedec9f1bce20a0e26ab4cc8ce2dda16c1ce2f35d0e072a56472b05e",
+  "identity": "5ebb692a87ff5849e957cfa97d894a32f2530211346cc98c60b12f747a59f977"
+}
